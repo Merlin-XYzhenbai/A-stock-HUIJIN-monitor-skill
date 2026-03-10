@@ -1,0 +1,5 @@
+{
+    "tushare_token": "请在这里填入您的Tushare Token",
+    "ma_days": 25,
+    "volume_threshold": 1.25
+}

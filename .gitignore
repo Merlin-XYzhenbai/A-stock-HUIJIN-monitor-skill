@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# Project specific (private - do not commit)
+config.json
+.env
+acceptance_report.txt
+image/ACCEPTANCE/
+
+# Project template (can commit)
+!config.json.example
+
+# Cache
+.cache/
+*.cache
+
+# Logs
+*.log
